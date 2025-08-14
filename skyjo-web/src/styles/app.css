@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: #f7f7f7;
+  color: #111;
+}
+
+h1, h2, h3 { margin: 8px 0; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 260px 1fr; /* J1 | centre | J2 */
+  gap: 24px;
+  align-items: start;
+}
+
+.column-left, .column-right { padding: 8px; }
+
+.column-center .panel {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  position: sticky;
+  top: 12px;
+}
+
+.stacks {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.stack { text-align: center; }
+.stack-title { font-weight: 600; margin-bottom: 6px; }
+
+.card-box {
+  width: 72px;
+  height: 108px;           /* réserve l’espace -> plus de “saut” */
+  margin: 4px auto;
+  position: relative;      /* les éléments sortants en absolute restent contenus */
+  display: grid;           /* centre proprement */
+  place-items: center;
+}
+.placeholder {
+  width: 72px;
+  height: 108px;
+  border: 1px dashed #334155;
+  border-radius: 8px;
+}
+
+.hand { margin-top: 8px; }
+
+.hint {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #2563eb;
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  background: #111827;
+  color: #fff;
+}
+button[disabled] { opacity: 0.5; cursor: not-allowed; }

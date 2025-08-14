@@ -1,0 +1,32 @@
+/* Mise en page du plateau */
+.board {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  grid-auto-rows: 120px;
+  gap: 12px;
+  padding: 16px 0;
+}
+
+/* Une ligne de cartes (si tu utilises des rangées) */
+.board-row {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 8px;
+}
+
+/* Conteneur d’une carte */
+.card-slot {
+  width: 80px;
+  height: 120px;
+  border-radius: 8px;
+  background: #20242a;
+  border: 1px solid #2e3440;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Etat survol/sélection (optionnel) */
+.card-slot:hover {
+  outline: 2px solid #4cc9f0;
+}
