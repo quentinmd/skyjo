@@ -1,0 +1,33 @@
+{
+  "name": "skyjo-web",
+  "version": "1.0.0",
+  "description": "A web application inspired by the game Skyjo.",
+  "main": "src/main.tsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "framer-motion": "^12.23.12",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^2.6.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^1.3.2",
+    "typescript": "^4.4.3"
+  },
+  "keywords": [
+    "skyjo",
+    "game",
+    "web"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
